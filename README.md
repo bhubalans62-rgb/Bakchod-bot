@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # ScholarCraft Studio (`AUTOMATE.BETA`)
 
 A full-stack web application that automates the creation of structured **academic lab reports (`.docx`)** and **PowerPoint presentations (`.pptx`)** from configurable templates, rich-text editing, OCR screenshot extraction, BibTeX references, and grounded open-book RAG citations.
@@ -92,3 +93,7 @@ npm run build --prefix frontend
 - **PDF Export via LibreOffice/Headless Chromium**: Currently exports native `.docx` and `.pptx` directly in Node.js; direct `.pdf` rendering can be added via `soffice --headless --convert-to pdf` or Playwright print-to-PDF.
 - **Multi-user Authentication**: Current MVP runs as a local single-workspace studio; JWT/OAuth user accounts and role-based project sharing can be layered onto the SQLite/PostgreSQL schema.
 - **DOCX/PPTX Round-trip Import**: Importing existing `.docx` files via `mammoth` into Tiptap JSON is planned for future iterations.
+=======
+# Bakchod-bot
+Our project investigates privacy-preserving AI approaches that minimize sensitive data exposure while enabling secure AI processing and insights. 
+>>>>>>> 3e720dfbfcc2346e22bd324fe4f58c61eb7507d5
