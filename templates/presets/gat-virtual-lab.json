@@ -1,0 +1,130 @@
+{
+  "id": "gat-virtual-lab",
+  "name": "Virtual Lab / Tool-Based Assignment",
+  "description": "42-page academic lab report structure with institutional header, metadata cover page, Index table, numbered experiment modules (Aim, Components, Diagram, Explanation, Observations, Results), and Faculty/HOD sign-off.",
+  "institution": "Global Academy of Technology",
+  "pageSetup": {
+    "pageSize": "A4",
+    "marginsInches": { "top": 0.9, "bottom": 0.75, "left": 0.85, "right": 0.85 },
+    "fontFamily": "Times New Roman",
+    "fontSizePt": 11
+  },
+  "header": {
+    "enabled": true,
+    "title": "GLOBAL ACADEMY OF TECHNOLOGY",
+    "subtitles": [
+      "Autonomous Institution Affiliated to Visvesvaraya Technological University",
+      "Approved by AICTE"
+    ],
+    "department": "Electronics and Communication Engineering",
+    "showDivider": true
+  },
+  "footer": {
+    "enabled": true,
+    "leftText": "Tool Based Assignment — Virtual Lab Report",
+    "showPageNumbers": true,
+    "pageNumberFormat": "Page {current} of {total}"
+  },
+  "coverPage": {
+    "documentTitle": "Tool Based Assignment",
+    "badgeText": "SDG 4: Quality Education",
+    "fields": [
+      {
+        "key": "subject",
+        "label": "Subject",
+        "type": "text",
+        "required": true,
+        "placeholder": "e.g., Introduction to Electronics and Communication Engineering",
+        "defaultValue": "Introduction to Electronics and Communication Engineering"
+      },
+      {
+        "key": "subjectCode",
+        "label": "Subject Code",
+        "type": "text",
+        "required": true,
+        "placeholder": "e.g., BESC26104C",
+        "defaultValue": "BESC26104C"
+      },
+      {
+        "key": "studentName",
+        "label": "Name",
+        "type": "text",
+        "required": true,
+        "placeholder": "Student Full Name",
+        "defaultValue": ""
+      },
+      {
+        "key": "usn",
+        "label": "USN / Roll No.",
+        "type": "text",
+        "required": true,
+        "placeholder": "e.g., 1GA26AI068-T",
+        "defaultValue": ""
+      },
+      {
+        "key": "section",
+        "label": "Section & Branch",
+        "type": "text",
+        "required": false,
+        "placeholder": "e.g., I1, AIML",
+        "defaultValue": "I1, AIML"
+      },
+      {
+        "key": "facultyIncharge",
+        "label": "Faculty Incharge",
+        "type": "textarea",
+        "required": false,
+        "placeholder": "Name, Designation, Department",
+        "defaultValue": "Mrs. Sushma K Sattigeri\nAssistant Professor, Dept. of ECE"
+      },
+      {
+        "key": "toolUsed",
+        "label": "Tool Used",
+        "type": "text",
+        "required": false,
+        "placeholder": "e.g., Virtual Lab",
+        "defaultValue": "Virtual Lab"
+      },
+      {
+        "key": "sdgMapping",
+        "label": "SDG Mapping",
+        "type": "text",
+        "required": false,
+        "placeholder": "e.g., SDG 4: Quality Education",
+        "defaultValue": "SDG 4: Quality Education"
+      }
+    ]
+  },
+  "toc": {
+    "enabled": true,
+    "title": "INDEX",
+    "style": "both",
+    "columns": ["SL.NO", "EXPERIMENTS"]
+  },
+  "sectionSchema": {
+    "itemPrefix": "Experiment",
+    "numberingStyle": "numeric",
+    "recommendedSubheadings": [
+      "Aim",
+      "Components Used",
+      "Circuit Diagram",
+      "Explanation",
+      "Output Waveforms & Observations",
+      "Results"
+    ],
+    "defaultContentBlocks": [
+      "Aim: At the end of the experiment, the student would be able to explain and verify the core principles.",
+      "Components Used: Virtual laboratory simulation, DC power supply, resistors, measuring instruments.",
+      "Explanation: Provide theoretical background with inline citations.",
+      "Results: Summarize experimental findings and verification outcomes."
+    ]
+  },
+  "signOff": {
+    "enabled": true,
+    "leftLabel": "Faculty Incharge",
+    "leftDetailsKey": "facultyIncharge",
+    "rightLabel": "HOD, ECE",
+    "rightDetails": "Department of Electronics and Communication Engineering"
+  },
+  "pptThemeDefault": "gat-classic"
+}

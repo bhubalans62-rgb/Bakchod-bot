@@ -1,0 +1,101 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "AcademicReportTemplate",
+  "type": "object",
+  "required": ["id", "name", "header", "footer", "coverPage", "toc", "sectionSchema"],
+  "properties": {
+    "id": { "type": "string" },
+    "name": { "type": "string" },
+    "description": { "type": "string" },
+    "institution": { "type": "string" },
+    "pageSetup": {
+      "type": "object",
+      "properties": {
+        "pageSize": { "type": "string", "enum": ["A4", "LETTER"] },
+        "marginsInches": {
+          "type": "object",
+          "properties": {
+            "top": { "type": "number" },
+            "bottom": { "type": "number" },
+            "left": { "type": "number" },
+            "right": { "type": "number" }
+          }
+        },
+        "fontFamily": { "type": "string" },
+        "fontSizePt": { "type": "number" }
+      }
+    },
+    "header": {
+      "type": "object",
+      "properties": {
+        "enabled": { "type": "boolean" },
+        "title": { "type": "string" },
+        "subtitles": { "type": "array", "items": { "type": "string" } },
+        "department": { "type": "string" },
+        "showDivider": { "type": "boolean" }
+      }
+    },
+    "footer": {
+      "type": "object",
+      "properties": {
+        "enabled": { "type": "boolean" },
+        "leftText": { "type": "string" },
+        "showPageNumbers": { "type": "boolean" },
+        "pageNumberFormat": { "type": "string" }
+      }
+    },
+    "coverPage": {
+      "type": "object",
+      "required": ["documentTitle", "fields"],
+      "properties": {
+        "documentTitle": { "type": "string" },
+        "badgeText": { "type": "string" },
+        "fields": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["key", "label", "type"],
+            "properties": {
+              "key": { "type": "string" },
+              "label": { "type": "string" },
+              "type": { "type": "string", "enum": ["text", "textarea", "select", "date"] },
+              "required": { "type": "boolean" },
+              "placeholder": { "type": "string" },
+              "defaultValue": { "type": "string" },
+              "options": { "type": "array", "items": { "type": "string" } }
+            }
+          }
+        }
+      }
+    },
+    "toc": {
+      "type": "object",
+      "properties": {
+        "enabled": { "type": "boolean" },
+        "title": { "type": "string" },
+        "style": { "type": "string", "enum": ["index_table", "word_toc", "both"] },
+        "columns": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "sectionSchema": {
+      "type": "object",
+      "properties": {
+        "itemPrefix": { "type": "string" },
+        "numberingStyle": { "type": "string", "enum": ["numeric", "none"] },
+        "recommendedSubheadings": { "type": "array", "items": { "type": "string" } },
+        "defaultContentBlocks": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "signOff": {
+      "type": "object",
+      "properties": {
+        "enabled": { "type": "boolean" },
+        "leftLabel": { "type": "string" },
+        "leftDetailsKey": { "type": "string" },
+        "rightLabel": { "type": "string" },
+        "rightDetails": { "type": "string" }
+      }
+    },
+    "pptThemeDefault": { "type": "string" }
+  }
+}

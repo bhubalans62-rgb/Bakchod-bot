@@ -1,0 +1,109 @@
+{
+  "id": "ieee-academic-report",
+  "name": "Academic Technical & Research Report",
+  "description": "Flexible course project or research report template with abstract, numbered sections, figures, citations, and bibliography.",
+  "institution": "Department of Engineering & Computer Science",
+  "pageSetup": {
+    "pageSize": "LETTER",
+    "marginsInches": { "top": 1.0, "bottom": 1.0, "left": 1.0, "right": 1.0 },
+    "fontFamily": "Georgia",
+    "fontSizePt": 11
+  },
+  "header": {
+    "enabled": true,
+    "title": "ACADEMIC TECHNICAL REPORT",
+    "subtitles": ["Course Capstone & Laboratory Documentation"],
+    "department": "School of Engineering",
+    "showDivider": true
+  },
+  "footer": {
+    "enabled": true,
+    "leftText": "Academic Technical Report",
+    "showPageNumbers": true,
+    "pageNumberFormat": "Page {current} of {total}"
+  },
+  "coverPage": {
+    "documentTitle": "Project Technical Report",
+    "badgeText": "Peer-Reviewed Format",
+    "fields": [
+      {
+        "key": "reportTitle",
+        "label": "Project / Report Title",
+        "type": "text",
+        "required": true,
+        "placeholder": "Enter report title",
+        "defaultValue": ""
+      },
+      {
+        "key": "course",
+        "label": "Course Name & Code",
+        "type": "text",
+        "required": true,
+        "placeholder": "e.g., CS401 — Embedded Systems",
+        "defaultValue": ""
+      },
+      {
+        "key": "authors",
+        "label": "Author(s)",
+        "type": "text",
+        "required": true,
+        "placeholder": "Author Name(s) & ID(s)",
+        "defaultValue": ""
+      },
+      {
+        "key": "instructor",
+        "label": "Instructor / Advisor",
+        "type": "text",
+        "required": false,
+        "placeholder": "Advisor Name",
+        "defaultValue": ""
+      },
+      {
+        "key": "submissionDate",
+        "label": "Submission Date",
+        "type": "date",
+        "required": false,
+        "placeholder": "YYYY-MM-DD",
+        "defaultValue": ""
+      },
+      {
+        "key": "abstract",
+        "label": "Abstract",
+        "type": "textarea",
+        "required": false,
+        "placeholder": "Concise summary of problem, methodology, and findings",
+        "defaultValue": ""
+      }
+    ]
+  },
+  "toc": {
+    "enabled": true,
+    "title": "TABLE OF CONTENTS",
+    "style": "both",
+    "columns": ["SEC.", "TITLE"]
+  },
+  "sectionSchema": {
+    "itemPrefix": "Section",
+    "numberingStyle": "numeric",
+    "recommendedSubheadings": [
+      "Overview & Objectives",
+      "Methodology",
+      "Experimental Setup & Data",
+      "Analysis & Discussion",
+      "Conclusion"
+    ],
+    "defaultContentBlocks": [
+      "Overview & Objectives: State the problem and objectives clearly.",
+      "Methodology: Describe the architecture, simulation, or experimental procedure.",
+      "Analysis & Discussion: Interpret the results with grounded citations."
+    ]
+  },
+  "signOff": {
+    "enabled": false,
+    "leftLabel": "Prepared By",
+    "leftDetailsKey": "authors",
+    "rightLabel": "Reviewed By",
+    "rightDetails": "Course Instructor"
+  },
+  "pptThemeDefault": "academic-navy"
+}
